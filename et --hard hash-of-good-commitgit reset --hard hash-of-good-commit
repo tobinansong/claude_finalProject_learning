@@ -1,0 +1,40 @@
+[33mb31f700[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32magent-teams[m[33m)[m built with agents
+[33m76a3155[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m ready for teams
+[33mef5ff24[m  ready for teams
+[33m5c2e752[m Merge pull request #4 from tobinansong/claude/market-data-backend-design-ndkyb
+[33m09346db[m[33m ([m[1;31morigin/claude/market-data-backend-design-ndkyb[m[33m)[m Consolidate docs to one summary; update terminal demo
+[33m2e589dc[m Fix all issues from market data code review (94 tests pass)
+[33m709fcc7[m new research
+[33m290b625[m new research
+[33mda191f4[m Merge pull request #2 from tobinansong/claude/market-data-backend-design-ndkyb
+[33m3cbb5ac[m Add MARKET_DATA_DESIGN.md with full implementation detail
+[33m061b310[m update
+[33m5354d67[m adding PLAN.md
+[33m4a220d4[m Merge pull request #1 from tobinansong/add-claude-github-actions-1773443974816
+[33m0342d41[m[33m ([m[1;31morigin/add-claude-github-actions-1773443974816[m[33m)[m "Update Claude Code Review workflow"
+[33m8cdbb4a[m "Update Claude PR Assistant workflow"
+[33m7d56d1b[m I added agents
+[33m0401d73[m[33m ([m[1;31mmyrepo/main[m[33m)[m first commit
+[33m14550e1[m Ready for Teams
+[33m01ee159[m Merge pull request #7 from ed-donner/market-data-demo
+[33m5594a85[m[33m ([m[1;31morigin/market-data-demo[m[33m)[m Add market data summary, backend CLAUDE.md, archive old planning docs
+[33me20c56a[m Add rich terminal demo for market data simulator
+[33m5e65c50[m Merge pull request #6 from ed-donner/fix/market-data-review-items
+[33m6a2b36e[m[33m ([m[1;31morigin/fix/market-data-review-items[m[33m)[m Remove lazy imports for massive package
+[33mf89aa14[m Fix all issues from market data code review
+[33m10aded7[m Merge pull request #5 from ed-donner/market-data-review
+[33m7e823b6[m[33m ([m[1;31morigin/market-data-review[m[33m)[m Add market data backend code review document
+[33mcdea3fb[m Merge pull request #4 from ed-donner/claude/issue-3-20260210-1826
+[33m395eaa7[m[33m ([m[1;31morigin/claude/issue-3-20260210-1826[m[33m)[m feat: implement complete market data backend
+[33mf9190e9[m Merge pull request #2 from ed-donner/claude/market-data-backend-design-eoSLj
+[33m9df2c79[m[33m ([m[1;31morigin/claude/market-data-backend-design-eoSLj[m[33m)[m Add detailed market data backend design document
+[33m678a538[m Merge pull request #1 from ed-donner/add-claude-github-actions-1770689748722
+[33m8410125[m[33m ([m[1;31morigin/add-claude-github-actions-1770689748722[m[33m)[m "Claude Code Review workflow"
+[33mc997a32[m "Claude PR Assistant workflow"
+[33m9f858dc[m Documentation for market data
+[33m0caf3dc[m Removed temporary plugin and review
+[33m6b568a9[m[33m ([m[1;31morigin/start[m[33m)[m Updated docs and settings
+[33m15480f8[m Simplified plan
+[33m77a03ca[m Prepared for lecture
+[33m8f25050[m First plan and command
+[33m8e9bb6b[m Initial commit

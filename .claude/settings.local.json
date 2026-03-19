@@ -17,7 +17,20 @@
       "Bash(claude auth:*)",
       "Bash(claude auth whoami:*)",
       "Bash(python3:*)",
-      "Bash(ls:*)"
+      "Bash(ls:*)",
+      "Bash(npx create-next-app@latest frontend --typescript --tailwind --no-eslint --no-src-dir --no-app --no-import-alias)",
+      "Bash(uv run:*)",
+      "Bash(npx create-next-app@latest frontend --typescript --tailwind --no-eslint --no-src-dir --no-app --no-import-alias --yes)",
+      "Bash(npm install:*)",
+      "Bash(uv sync:*)",
+      "Bash(npm run:*)",
+      "Bash(npx jest:*)",
+      "Bash(docker compose:*)",
+      "Bash(npx playwright:*)",
+      "Bash(BASE_URL=http://localhost:8000 npx playwright test --reporter=list)",
+      "Bash(BASE_URL=http://localhost:8000 npx playwright test e2e/debug.spec.ts --reporter=list)",
+      "Bash(docker exec:*)",
+      "Bash(docker ps:*)"
     ]
   },
   "sandbox": {

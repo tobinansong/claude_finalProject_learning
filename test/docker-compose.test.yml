@@ -1,0 +1,32 @@
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    environment:
+      - LLM_MOCK=true
+    ports:
+      - "8000:8000"
+    volumes:
+      - test-data:/app/db
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 15s
+
+  playwright:
+    image: mcr.microsoft.com/playwright:v1.40.0-jammy
+    depends_on:
+      app:
+        condition: service_healthy
+    volumes:
+      - ./:/tests
+    working_dir: /tests
+    environment:
+      - BASE_URL=http://app:8000
+    command: bash -c "npm install && npx playwright test"
+
+volumes:
+  test-data:

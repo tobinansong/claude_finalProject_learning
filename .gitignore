@@ -136,6 +136,7 @@ celerybeat.pid
 
 # Environments
 .env
+.env.example
 .envrc
 .venv
 env/
@@ -205,3 +206,11 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# FinAlly project-specific
+db/finally.db
+db/finally.db-journal
+db/finally.db-wal
+node_modules/
+.next/
+frontend/out/
